@@ -1,0 +1,23 @@
+print("Halo Smurfette");
+print("Halo Papa Smurf");
+print("Halo Smurf Kekar");
+print("Halo Smurf Kacamata");
+print("Halo Smurf Gerutu");
+print("Halo Smurf Badut");
+print("Halo Smurf Gembul");
+print("Halo Smurf Genit");
+print("Halo Smurf Terampil");
+print("Halo Smurf Petani");
+print("Halo Smurf Pemalas");
+print("Halo Smurf Pemusik");
+print("Halo Smurf Pelukis");
+print("Halo Smurf Penyair");
+print("Halo Smurf Penjahit");
+print("Halo Gargamel");
+print("Halo Smurfwillow");
+print("Halo Smurfstorm");
+print("Halo Smurfblossom");
+print("Halo Smurflily");
+print("Halo Smurfbegonia");
+print("Halo Smurfmeteorite");
+
